@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#2f5bff">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="description" content="Podium: a daily rank-guessing game. Tap who holds the rank, beat the timer, chase combos and streaks.">
+<title>Podium – the daily rank game</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@600;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body><main>
+<div class="logo"><div class="pod"><div style="height:46px;background:#c3cad8">🥈</div><div style="height:64px;background:var(--gold)">🥇</div><div style="height:36px;background:#dc9156">🥉</div></div><h1>PODIUM</h1></div>
+
+<section class="card center" id="home">
+<div style="font-size:18px;line-height:1.5"><div class="meta" id="stats"></div><div style="font-size:17px;line-height:1.45">Get a <b>category</b> and a <b>rank</b>. Tap who holds that rank.<br>Chain good rounds for a <b>combo bonus</b> 🔥</div></div>
+<div id="play" style="margin-top:8px"></div>
+<div id="locked" hidden><div style="font-size:18px;margin-top:10px" id="lt"></div><div class="muted" style="margin:6px 0" id="lsub"></div><button id="buy">Unlock unlimited · $5</button><button class="sm" id="demo">Preview unlimited mode</button><div class="muted" id="note" style="font-size:13px;margin-top:8px"></div></div>
+</section>
+
+<section class="card" id="game" hidden>
+<div class="meta"><span id="rd"></span><span id="sc"></span><span id="tm"></span></div>
+<div class="bar" id="bar"><i></i></div>
+<div class="top"><div class="tag" id="num"></div><div class="cn"><small>Who holds this rank in</small><span id="cat"></span></div></div>
+<div id="ask"><div class="opts" id="opts"></div><button id="sub" disabled>Lock it in</button><div class="pw"><button class="sm" id="hint">🔦 Remove 4 (−25%)</button><button class="sm" id="plus">⏱ +10s</button></div><div id="msg"></div></div>
+<div id="res" hidden><div class="scale" id="scale"></div><div id="out"></div><button id="next" class="alt" hidden>Next</button></div>
+</section>
+
+<section class="card center" id="end" hidden>
+<div class="muted">Final score</div><div class="big" id="fin"></div>
+<div style="font-size:20px;font-weight:700" id="title"></div>
+<div style="font-size:18px;margin-top:12px" id="glob">Checking the global board…</div>
+<div id="badges"></div><div class="muted" id="xpline" style="margin-top:8px"></div><button id="share" class="alt">📤 Share my score</button><div class="muted" id="sharebox" style="font-size:13px;margin-top:6px;white-space:pre-wrap"></div><button id="again">Back to start</button>
+</section>
+</main>
+<script src="data.js"></script>
+<script src="main.js"></script></body></html>

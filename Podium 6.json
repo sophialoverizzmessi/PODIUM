@@ -1,0 +1,9 @@
+{
+  "name": "podium",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "start": "npx serve .",
+    "cap:build": "mkdir -p www && cp index.html style.css data.js main.js sw.js manifest.webmanifest favicon.svg icon-192.png icon-512.png www/"
+  }
+}
